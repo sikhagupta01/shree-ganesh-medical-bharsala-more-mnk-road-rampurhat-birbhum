@@ -9,9 +9,10 @@
 </script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Shree Ganesh Medical at Bharsala More, Rampurhat Guide</title>
-  <meta name="description" content="Find Shree Ganesh Medical (শ্রী গনেশ মেডিক্যাল) at Bharsala More, MNK Road, Rampurhat (731224). Check store timings, Google Map & call 096358 86453 before visiting.">
+  <title>Shree Ganesh Medical | Medical Shop &amp; Pharmacy in Bharsala More, Rampurhat</title>
+  <meta name="description" content="Shree Ganesh Medical (শ্রী গনেশ মেডিক্যাল) is a trusted medical shop and pharmacy at Bharsala More, MNK Road, Rampurhat (731224). Check store timings, Google Map &amp; call 096358 86453 before visiting.">
   <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://shree-ganesh-medical-bharsala-more.vercel.app/">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -27,7 +28,8 @@
         "@id": "#shree-ganesh-medical-rampurhat",
         "name": "Shree Ganesh Medical",
         "alternateName": "শ্রী গনেশ মেডিক্যাল",
-        "description": "Local medical store near Bharsala More on MNK Road (near Sabji Bazar and Bharsala Para) in Rampurhat, Birbhum, West Bengal 731224.",
+        "description": "Medical shop, chemist, and pharmacy near Bharsala More on MNK Road (near Sabji Bazar and Bharsala Para) in Rampurhat, Birbhum, West Bengal 731224.",
+        "url": "https://shree-ganesh-medical-bharsala-more.vercel.app/",
         "telephone": "+919635886453",
         "hasMap": "https://www.google.com/maps/search/?api=1&query=24.1695,87.7850",
         "geo": {
@@ -47,10 +49,10 @@
       },
       {
         "@type": "Article",
-        "headline": "Shree Ganesh Medical (শ্রী গনেশ মেডিক্যাল) at Bharsala More, MNK Road, Rampurhat",
-        "description": "Local guide to Shree Ganesh Medical (শ্রী গনেশ মেডিক্যাল) near Bharsala More on MNK Road in Rampurhat, Birbhum, West Bengal 731224, with Google Map directions and pre-visit call checks.",
+        "headline": "Shree Ganesh Medical (শ্রী গনেশ মেডিক্যাল) | Medical Shop & Pharmacy at Bharsala More, Rampurhat",
+        "description": "Local guide to Shree Ganesh Medical (শ্রী গনেশ মেডিক্যাল), a medical shop and pharmacy near Bharsala More on MNK Road in Rampurhat, Birbhum, West Bengal 731224.",
         "datePublished": "2026-11-27",
-        "dateModified": "2026-11-27",
+        "dateModified": "2026-12-03",
         "about": {
           "@id": "#shree-ganesh-medical-rampurhat"
         }
@@ -62,13 +64,13 @@
             "@type": "ListItem",
             "position": 1,
             "name": "Home",
-            "item": "#top"
+            "item": "https://shree-ganesh-medical-bharsala-more.vercel.app/#top"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "Shree Ganesh Medical at Bharsala More, MNK Road, Rampurhat",
-            "item": "#location"
+            "name": "Shree Ganesh Medical — Medical Shop in Bharsala More, Rampurhat",
+            "item": "https://shree-ganesh-medical-bharsala-more.vercel.app/#location"
           }
         ]
       },
@@ -96,7 +98,7 @@
             "name": "What is the phone number for Shree Ganesh Medical at Bharsala More?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "The contact number is 096358 86453 (+91 96358 86453). Calling ahead helps you check current store timings and item availability before going to MNK Road."
+              "text": "The contact number is 096358 86453 (+91 96358 86453). Calling ahead helps you check current store timings and medicine availability before going to MNK Road."
             }
           },
           {
@@ -157,25 +159,40 @@
 
     .container { max-width: 960px; margin: 0 auto; padding: 0 20px; }
 
-    /* Top Bar */
+    /* Moving Ticker Top Bar */
     .topbar {
       background: var(--teal);
       color: #e2e8f0;
-      font-size: 0.85rem;
-      padding: 9px 16px;
+      font-size: 0.86rem;
+      padding: 9px 0;
       border-bottom: 3px solid #14b8a6;
+      overflow: hidden;
+      white-space: nowrap;
     }
-    .topbar-inner {
-      max-width: 960px;
-      margin: 0 auto;
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 8px;
+    .marquee-track {
+      display: inline-flex;
+      width: max-content;
+      animation: ticker-scroll 26s linear infinite;
+    }
+    .topbar:hover .marquee-track {
+      animation-play-state: paused;
+    }
+    .marquee-item {
+      display: inline-block;
+      padding-right: 48px;
     }
     .topbar strong { color: #ffffff; }
     .topbar a { color: #99f6e4; font-weight: 700; text-decoration: none; }
+    .topbar a:hover { text-decoration: underline; }
+
+    @keyframes ticker-scroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .marquee-track { animation: none; white-space: normal; padding: 0 16px; }
+    }
 
     /* Header */
     header { background: var(--white); border-bottom: 1px solid var(--rule); }
@@ -435,18 +452,21 @@
     }
     @media (max-width: 600px) {
       .cta-row .btn { width: 100%; }
-      .topbar-inner { justify-content: center; text-align: center; }
       .map-box iframe { height: 280px; }
     }
   </style>
 </head>
 <body>
 
-  <!-- Top Bar -->
+  <!-- Moving Ticker Top Bar -->
   <div class="topbar">
-    <div class="topbar-inner">
-      <span><strong>SHREE GANESH MEDICAL (শ্রী গনেশ মেডিক্যাল)</strong> &bull; Bharsala More, MNK Road, Rampurhat 731224</span>
-      <span>Direct Call: <a href="tel:+919635886453">096358 86453</a></span>
+    <div class="marquee-track">
+      <span class="marquee-item">
+        <strong>SHREE GANESH MEDICAL (শ্রী গনেশ মেডিক্যাল)</strong> &bull; Medical Shop &amp; Pharmacy, Bharsala More, MNK Road, Rampurhat 731224 &bull; Call Ahead for Hours &amp; Medicine Stock: <a href="tel:+919635886453">096358 86453</a>
+      </span>
+      <span class="marquee-item" aria-hidden="true">
+        <strong>SHREE GANESH MEDICAL (শ্রী গনেশ মেডিক্যাল)</strong> &bull; Medical Shop &amp; Pharmacy, Bharsala More, MNK Road, Rampurhat 731224 &bull; Call Ahead for Hours &amp; Medicine Stock: <a href="tel:+919635886453">096358 86453</a>
+      </span>
     </div>
   </div>
 
@@ -455,7 +475,7 @@
     <div class="header-inner">
       <a href="#top" class="brand">
         Shree Ganesh Medical
-        <span>শ্রী গনেশ মেডিক্যাল &bull; Bharsala More, MNK Road, Rampurhat, Birbhum</span>
+        <span>শ্রী গনেশ মেডিক্যাল &bull; Medical Shop &amp; Pharmacy, Bharsala More, MNK Road, Rampurhat</span>
       </a>
       <ul class="nav">
         <li><a href="#location">Location &amp; Address</a></li>
@@ -471,10 +491,10 @@
   <div id="top" class="hero">
     <div class="container hero-grid">
       <div>
-        <span class="eyebrow">Bharsala More, MNK Road &bull; Rampurhat, Birbhum, WB 731224</span>
-        <h1>Shree Ganesh Medical (শ্রী গনেশ মেডিক্যাল) at Bharsala More, MNK Road, Rampurhat</h1>
+        <span class="eyebrow">Medical Shop &amp; Pharmacy &bull; Bharsala More, MNK Road, Rampurhat 731224</span>
+        <h1>Shree Ganesh Medical (শ্রী গনেশ মেডিক্যাল) &mdash; Medical Shop &amp; Pharmacy in Bharsala More, Rampurhat</h1>
         <p class="lead">
-          Searching for a medical shop in Rampurhat can send you to the wrong town or outdated opening hours. <strong>Shree Ganesh Medical (শ্রী গনেশ মেডিক্যাল) at Bharsala More, MNK Road, Rampurhat</strong> sits in Birbhum, West Bengal (731224) near Sabji Bazar and Bharsala Para. A quick call to <strong>096358 86453</strong> before you leave helps confirm store hours and check items so you do not waste a trip.
+          Looking for a reliable medical shop or pharmacy in Rampurhat? <strong>Shree Ganesh Medical (শ্রী গনেশ মেডিক্যাল) at Bharsala More, MNK Road, Rampurhat</strong> serves residents and caregivers across Birbhum, West Bengal (731224) near Sabji Bazar and Bharsala Para. A quick call to <strong>096358 86453</strong> before you leave helps confirm store hours and medicine stock so you do not waste a trip.
         </p>
         <div class="cta-row">
           <a href="tel:+919635886453" class="btn btn-teal">Call Now: 096358 86453</a>
@@ -484,9 +504,10 @@
       </div>
 
       <aside class="desk-card">
-        <div class="desk-head">Verified Store Details</div>
+        <div class="desk-head">Verified Pharmacy Details</div>
         <div class="desk-row"><span>English Name</span><strong>Shree Ganesh Medical</strong></div>
         <div class="desk-row"><span>Bengali Name</span><strong>শ্রী গনেশ মেডিক্যাল</strong></div>
+        <div class="desk-row"><span>Category</span><strong>Medical Shop &amp; Pharmacy</strong></div>
         <div class="desk-row"><span>Landmark</span><strong>Bharsala More, MNK Road</strong></div>
         <div class="desk-row"><span>Area / PIN</span><strong>Rampurhat, WB 731224</strong></div>
         <div class="desk-row"><span>Mobile / Call</span><strong><a href="tel:+919635886453">096358 86453</a></strong></div>
@@ -504,11 +525,11 @@
 
       <!-- Featured Snippet Block -->
       <div class="snippet-box">
-        <strong>Shree Ganesh Medical (শ্রী গনেশ মেডিক্যাল)</strong> is a local medical store located near Bharsala More on MNK Road in Rampurhat, Birbhum, West Bengal 731224. Local visitors and caregivers can reach the store on <strong>096358 86453</strong> to confirm opening hours and medicine availability before visiting.
+        <strong>Shree Ganesh Medical (শ্রী গনেশ মেডিক্যাল)</strong> is a local medical shop and pharmacy located near Bharsala More on MNK Road in Rampurhat, Birbhum, West Bengal 731224. Local visitors and caregivers can reach the pharmacy on <strong>096358 86453</strong> to confirm opening hours and medicine availability before visiting.
       </div>
 
       <p class="sec-p">
-        Search results for similar names often mix up <strong>Rampurhat</strong> in West Bengal with <strong>Rampur</strong> in Uttar Pradesh or <strong>Rampur</strong> in Ratnagiri, Maharashtra. Checking <code>Rampurhat, Birbhum, West Bengal</code> and PIN <code>731224</code> keeps you on the right listing.
+        Search results for similar names often mix up <strong>Rampurhat</strong> in West Bengal with <strong>Rampur</strong> in Uttar Pradesh or <strong>Rampur</strong> in Ratnagiri, Maharashtra. Checking <code>Rampurhat, Birbhum, West Bengal</code> and PIN <code>731224</code> keeps you on the right medical store listing.
       </p>
 
       <div class="table-box">
@@ -521,6 +542,7 @@
           </thead>
           <tbody>
             <tr><td><strong>Store Name</strong></td><td>Shree Ganesh Medical (শ্রী গনেশ মেডিক্যাল)</td></tr>
+            <tr><td><strong>Store Type</strong></td><td>Medical Shop, Chemist &amp; Pharmacy</td></tr>
             <tr><td><strong>Area &amp; Street</strong></td><td>Bharsala More, MNK Road (near Sabji Bazar / Bharsala Para)</td></tr>
             <tr><td><strong>City, District &amp; PIN</strong></td><td>Rampurhat, Birbhum, West Bengal – 731224</td></tr>
             <tr><td><strong>Contact Number</strong></td><td>096358 86453 (+91 96358 86453)</td></tr>
@@ -535,13 +557,13 @@
 
       <figure class="photo-box">
         <div class="photo-slot">
-          <img src="images/shree-ganesh-medical-bharsala-more-rampurhat.webp" alt="Shree Ganesh Medical near Bharsala More on MNK Road in Rampurhat West Bengal 731224" onerror="this.style.display='none'">
+          <img src="images/shree-ganesh-medical-bharsala-more-rampurhat.webp" alt="Shree Ganesh Medical shop and pharmacy near Bharsala More on MNK Road in Rampurhat West Bengal 731224" onerror="this.style.display='none'">
           <div style="color:var(--muted);font-size:0.9rem;">
             <strong style="display:block;color:var(--teal);margin-bottom:4px;">Storefront Photo Holder</strong>
             Upload <code>images/shree-ganesh-medical-bharsala-more-rampurhat.webp</code>
           </div>
         </div>
-        <figcaption class="photo-cap">Store area near Bharsala More on MNK Road, Rampurhat, Birbhum, West Bengal 731224.</figcaption>
+        <figcaption class="photo-cap">Medical store area near Bharsala More on MNK Road, Rampurhat, Birbhum, West Bengal 731224.</figcaption>
       </figure>
 
       <!-- Soft CTA -->
@@ -564,8 +586,8 @@
           <h3>3 Steps Before Heading to Bharsala More</h3>
           <ol>
             <li><strong>Call <code>096358 86453</code>:</strong> Ring before you set out, especially on weekends or holidays.</li>
-            <li><strong>Confirm Open Status:</strong> Ask whether the shop is open at the time you plan to arrive.</li>
-            <li><strong>Check Availability:</strong> Ask if your needed medicine or item is in stock before traveling.</li>
+            <li><strong>Confirm Open Status:</strong> Ask whether the pharmacy is open at the time you plan to arrive.</li>
+            <li><strong>Check Availability:</strong> Ask if your needed medicine or healthcare item is in stock before traveling.</li>
           </ol>
         </div>
 
@@ -573,7 +595,7 @@
           <h3>Caregiver Pre-Visit Checklist</h3>
           <ul>
             <li>Have the exact medicine name and strength ready from your prescription.</li>
-            <li>Mention that you are looking for the store near Bharsala More on MNK Road, Rampurhat.</li>
+            <li>Mention that you are looking for the medical shop near Bharsala More on MNK Road, Rampurhat.</li>
             <li>Ask whether the item is available before traveling from outside Bharsala Para.</li>
             <li>Confirm hours and stock directly on <strong>096358 86453</strong>.</li>
           </ul>
@@ -582,7 +604,7 @@
 
       <!-- Mid CTA -->
       <div class="cta-strip">
-        <p><strong>Avoid Wasted Trips on Sunday or Evening Hours:</strong> Confirm whether the store is open right now before traveling to Bharsala More, Rampurhat.</p>
+        <p><strong>Avoid Wasted Trips on Sunday or Evening Hours:</strong> Confirm whether the medical store is open right now before traveling to Bharsala More, Rampurhat.</p>
         <a href="tel:+919635886453" class="btn btn-line">Check Hours: 096358 86453</a>
       </div>
     </section>
@@ -592,15 +614,15 @@
       <span class="sec-tag">03 / Pre-Visit Stock Enquiry</span>
       <h2>How to Check Medicine Availability at Bharsala More, Rampurhat</h2>
       <p class="sec-p">
-        Families picking up routine refills or prescription items often lose time checking multiple stops. When you call <strong>096358 86453</strong> ahead of your trip to Bharsala More, MNK Road, Rampurhat, keep the call brief and specific:
+        Families picking up routine refills or prescription medicines in Rampurhat often lose time checking multiple stops. When you call <strong>096358 86453</strong> ahead of your trip to Bharsala More, MNK Road, keep the call brief and specific:
       </p>
 
       <div class="panel">
         <h3>Three Quick Questions to Ask on 096358 86453</h3>
         <ol>
-          <li><strong>Current Hours:</strong> Ask whether the shop is open now or closing soon for the day.</li>
-          <li><strong>Item Availability:</strong> Share the exact medicine or item name you need so you know whether to visit right away.</li>
-          <li><strong>Prescription Requirements:</strong> Ask if a doctor's prescription is needed for your item before you travel.</li>
+          <li><strong>Current Hours:</strong> Ask whether the pharmacy is open now or closing soon for the day.</li>
+          <li><strong>Medicine Availability:</strong> Share the exact medicine or item name you need so you know whether to visit right away.</li>
+          <li><strong>Prescription Requirements:</strong> Ask if a doctor's prescription is needed for your medicine before you travel.</li>
         </ol>
       </div>
     </section>
@@ -641,11 +663,11 @@
       </details>
       <details class="faq">
         <summary>What is the Bengali name for Shree Ganesh Medical in Rampurhat?</summary>
-        <p>In Bengali script, the store is written as <strong>শ্রী গনেশ মেডিক্যাল</strong> alongside Shree Ganesh Medical. Having both names clear helps local residents find the Rampurhat listing in English or Bengali.</p>
+        <p>In Bengali script, the store is written as <strong>শ্রী গনেশ মেডিক্যাল</strong> alongside Shree Ganesh Medical. Having both names clear helps local residents find the Rampurhat medical store listing in English or Bengali.</p>
       </details>
       <details class="faq">
         <summary>What is the phone number for Shree Ganesh Medical at Bharsala More?</summary>
-        <p>The contact number is <a href="tel:+919635886453" style="color:var(--accent);font-weight:700;text-decoration:none;">096358 86453</a> (+91 96358 86453). Calling ahead helps you check current store timings and item availability before going to MNK Road.</p>
+        <p>The contact number is <a href="tel:+919635886453" style="color:var(--accent);font-weight:700;text-decoration:none;">096358 86453</a> (+91 96358 86453). Calling ahead helps you check current store timings and medicine availability before going to MNK Road.</p>
       </details>
       <details class="faq">
         <summary>Is Shree Ganesh Medical open on Sunday?</summary>
@@ -666,7 +688,7 @@
       <div class="closing-card">
         <h2>Call or WhatsApp Before Visiting Bharsala More, Rampurhat</h2>
         <p>
-          Before heading toward <strong>Shree Ganesh Medical (শ্রী গনেশ মেডিক্যাল) at Bharsala More, MNK Road, Rampurhat</strong>, call <strong>096358 86453</strong> (+91 96358 86453) or send a quick WhatsApp message to verify timings and availability. Checking <strong>Rampurhat, Birbhum, West Bengal 731224</strong> and calling ahead keeps local trips simple and direct.
+          Before heading toward <strong>Shree Ganesh Medical (শ্রী গনেশ মেডিক্যাল) at Bharsala More, MNK Road, Rampurhat</strong>, call <strong>096358 86453</strong> (+91 96358 86453) or send a quick WhatsApp message to verify timings and medicine availability. Checking <strong>Rampurhat, Birbhum, West Bengal 731224</strong> and calling ahead keeps local trips simple and direct.
         </p>
         <div class="cta-row">
           <a href="tel:+919635886453" class="btn btn-teal">Call Now: 096358 86453</a>
@@ -681,7 +703,7 @@
   <!-- Footer -->
   <footer>
     <div class="container">
-      <p style="margin-bottom:6px;"><strong>Shree Ganesh Medical (শ্রী গনেশ মেডিক্যাল)</strong> &middot; Bharsala More, MNK Road (near Sabji Bazar / Bharsala Para), Rampurhat, Birbhum, West Bengal 731224</p>
+      <p style="margin-bottom:6px;"><strong>Shree Ganesh Medical (শ্রী গনেশ মেডিক্যাল)</strong> &middot; Medical Shop &amp; Pharmacy, Bharsala More, MNK Road (near Sabji Bazar / Bharsala Para), Rampurhat, Birbhum, West Bengal 731224</p>
       <p>Call / Mobile: <a href="tel:+919635886453">096358 86453</a> (+91 96358 86453)</p>
     </div>
   </footer>
